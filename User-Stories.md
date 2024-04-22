@@ -72,7 +72,7 @@
 
 - **As a logged in user**, I want to be able to add, update, and delete comments on posts.
   - **Acceptance Criteria**: 
-    - Can click to add comments to a post by reblogging it, which may be text, photo, video, or audio.
+    - Can click to reblog a post and add comments, which may be text, photo, video, or audio.
     - Can update comments they created on a post.
     - Can delete their reblog of a post, thereby deleting the comment with it.
 
