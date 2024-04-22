@@ -13,7 +13,8 @@ Table posts {
   content VARCHAR,   
   user_id INTEGER FK references users.id,  
   total_likes INTEGER,   
-  tags VARCHAR   
+  tags VARCHAR,  
+  post_type VARCHAR,    
 }  
   
 Table reblogs {  
@@ -21,7 +22,8 @@ Table reblogs {
   user_id INTEGER FK references users.id,  
   post_id INTEGER FK references posts.id,  
   comment_content VARCHAR,  
-  tags VARCHAR   
+  tags VARCHAR,  
+  post_type VARCHAR    
 }  
   
 Table likes {  
