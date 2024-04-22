@@ -5,7 +5,7 @@ Thermos is a cozy clone of social media site Tumblr, whose main feature is the a
 - Users can use a demo login to try the site.  
 - Users must be logged in to like, comment, reblog, or create new posts or follow other users.  
 - Any user can view posts or other users' blogs and likes.
-- A user has their own page with their posts (created or reblogged), likes, and followers.  
+- A user has their own page with their posts (created or reblogged), likes, and following.  
   
 ## 2. Posts - CRUD  
 - Any user can view posts.
