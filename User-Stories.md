@@ -2,7 +2,7 @@
 
 ## Sign Up
 
-- **As a new visitor**, I want to sign up for an account so I can interact with posts.
+- **As a new visitor**, I want to sign up for an account so I can interact with posts and other users.
   - **Acceptance Criteria**:
     - Can enter a unique username and email.
     - Receives feedback on successful account creation or errors.
