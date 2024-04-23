@@ -1,5 +1,7 @@
 ![Thermos database schema](https://thermos-project-bucket.s3.us-east-2.amazonaws.com/DB-schema-diagram-4-23-2024.png)
 
+## Users
+
 Table users {  
   id INTEGER PK,  
   email VARCHAR(50) unique,  
@@ -7,7 +9,9 @@ Table users {
   hashed_password VARCHAR(100),  
   profile_picture_url VARCHAR unique  
 }  
-  
+
+## Posts
+
 Table posts {  
   id INTEGER PK,  
   title VARCHAR,  
@@ -19,6 +23,8 @@ Table posts {
   post_type VARCHAR,    
 }  
   
+## Reblogs
+
 Table reblogs {  
   id INTEGER PK,  
   user_id INTEGER FK references users.id,  
@@ -29,6 +35,8 @@ Table reblogs {
   reblogged_from INTEGER FK references users.id   
 }  
   
+## Likes
+
 Table likes {  
   id INTEGER PK,  
   user_id INTEGER FK references users.id,  
@@ -36,6 +44,7 @@ Table likes {
   reblog_id INTEGER FK references reblogs.id  
 }  
   
+## Follows
 
 Table follows {  
   id INTEGER PK,  
