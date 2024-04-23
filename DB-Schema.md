@@ -1,4 +1,4 @@
-![Thermos database schema](https://thermos-project-bucket.s3.us-east-2.amazonaws.com/Screenshot-2024-04-23-102604.png)
+![Thermos database schema](https://thermos-project-bucket.s3.us-east-2.amazonaws.com/DB-schema-diagram-4-23-2024.png)
 
 Table users {  
   id INTEGER PK,  
@@ -25,7 +25,8 @@ Table reblogs {
   post_id INTEGER FK references posts.id,  
   comment_content VARCHAR,  
   tags VARCHAR,  
-  post_type VARCHAR    
+  post_type VARCHAR,  
+  reblogged_from INTEGER FK references users.id   
 }  
   
 Table likes {  
