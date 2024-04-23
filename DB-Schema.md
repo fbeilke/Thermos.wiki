@@ -4,13 +4,15 @@ Table users {
   id INTEGER PK,  
   email VARCHAR(50) unique,  
   blog_name VARCHAR(100) unique,  
-  hashed_password VARCHAR(100)  
+  hashed_password VARCHAR(100),  
+  profile_picture_url VARCHAR unique  
 }  
   
 Table posts {  
   id INTEGER PK,  
   title VARCHAR,  
-  content VARCHAR,   
+  content VARCHAR, 
+  caption VARCHAR,    
   user_id INTEGER FK references users.id,  
   total_likes INTEGER,   
   tags VARCHAR,  
