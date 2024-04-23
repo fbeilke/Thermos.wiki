@@ -1,4 +1,4 @@
-![Thermos database schema](https://thermos-project-bucket.s3.us-east-2.amazonaws.com/DB-schema-diagram-4-23-2024.png)
+![Thermos database schema]()
 
 ## Users
 
