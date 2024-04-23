@@ -1,4 +1,4 @@
-![Thermos database schema](https://thermos-project-bucket.s3.us-east-2.amazonaws.com/Screenshot+2024-04-22+185701.png)
+![Thermos database schema](https://thermos-project-bucket.s3.us-east-2.amazonaws.com/Screenshot-2024-04-23-102604.png)
 
 Table users {  
   id INTEGER PK,  
