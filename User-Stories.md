@@ -6,6 +6,7 @@
   - **Acceptance Criteria**:
     - Can enter a unique username and email.
     - Receives feedback on successful account creation or errors.
+    - Opens modal from button on navbar
 
 ## Log In
 
@@ -13,6 +14,7 @@
   - **Acceptance Criteria**:
     - Can enter my registered email and password.
     - Receives feedback on successful login or errors.
+    - Opens modal from button on navbar
 
 ## Log Out
 
@@ -20,12 +22,14 @@
   - **Acceptance Criteria**:
     - Can click a log out button.
     - Receives confirmation of successful logout.
+    - Button on sidebar under Account heading
 
 ## Demo User Access
 
 - **As a prospective user**, I want to explore the site with a demo account before deciding to sign up.
   - **Acceptance Criteria**:
     - Can access the site's features using a demo account.
+    - Button on login modal.
 
 ## Blog Page
 
@@ -35,6 +39,7 @@
     - Can click on a blog name and see a list of posts they either created or reblogged, with the most recent at the top.
     - Can switch to see the user's liked posts in a list, with the most recent at the top.
     - Can switch to see a list of other users that this blog user is following.
+    - Found at /blogs/:blogname
 
 # Posts
 
@@ -43,22 +48,29 @@
 - **As any user**, I want to be able to see a feed of posts I may like. 
   - **Acceptance Criteria**:
     - Can view randomized posts in a feed to see new users and content they may not have interacted with before.
-    - Can view posts to see if Thermos is a site they would like to use before signing up. 
+    - Can view posts to see if Thermos is a site they would like to use before signing up.
+    - Found at home for non-logged in or at Explore link in sidebar for logged in user.
+
+- **As a logged in user**, I want to be able to see a feed of posts only from blogs I follow.
+  - **Acceptance Criteria**:
+    - Posts organized by most recent at the top 
+    - Found at home for logged in user
 
 ## Reblogging Posts
 
 - **As a logged in user**, I want to be able to share posts that I want on my page and show to my followers.
   - **Acceptance Criteria**: 
-    - Can click a button to open a modal that allows user to reblog post.
-    - Can delete posts from their page that they have reblogged.
+    - Can click a button at the bottom of the post to open a modal that allows user to reblog post.
+    - Can delete posts from their page that they have reblogged using button at the bottom of post.
 
 ## Creating Posts 
 
 - **As a logged in user**, I want to be able to create my own posts to show on my page and to my followers.
   - **Acceptance Criteria**:
-    - Can click on any of a range of post types to create, including Text, Photo, Video, or Audio.
-    - Can update any posts that they created.
-    - Can delete any posts that they created.
+    - Can click on any of a range of post types to create, including Text, Photo, Video, or Audio found using buttons at the top of main page.
+    - Opens a modal to input post information.
+    - Can update any posts that they created using button at the bottom of the post.
+    - Can delete any posts that they created using button at the bottom of the post.
 
 # Comments
 
@@ -73,8 +85,8 @@
 - **As a logged in user**, I want to be able to add, update, and delete comments on posts.
   - **Acceptance Criteria**: 
     - Can click to reblog a post and add comments, which may be text, photo, video, or audio.
-    - Can update comments they created on a post.
-    - Can delete their reblog of a post, thereby deleting the comment with it.
+    - Can update comments they created on a post using button at the bottom of the post.
+    - Can delete their reblog of a post, thereby deleting the comment with it using button at the bottom of the post.
 
 # Likes
 
@@ -82,17 +94,19 @@
 
 - **As any user**, I want to be able to see likes. 
   - **Acceptance Criteria**:
-    - View likes at the bottom of each post
+    - View number of likes at the bottom of each post
 
 ## Viewing List of Likes
 
 - **As any user**, I want to be able to see a list of posts that a blog I am looking at likes.
   - **Acceptance Criteria**: 
     - Can click on likes on user page to see list of liked posts.
+    - Takes user to  /blogs/:blogname/likes
 
 - **As a logged in user**, I want to be able to see a list of posts I like.
   - **Acceptance Criteria**:
     - Can click on likes on the menu to the side of the main feed.
+    - Takes user to /likes
 
 ## Adding and Removing Likes
 
@@ -100,6 +114,7 @@
   - **Acceptance Criteria**:
     - Can click like button to add a like to that post.
     - Can click like button again to remove their like from that post.
+    - Found at the bottom of the post.
 
 # Followers/Following
 
@@ -107,23 +122,26 @@
 
 - **As a logged in user**, I want to be able to see who is my follower, another user following my blog.
   - **Acceptance Criteria**:
-    - Can view a list of users that follow their blog on a link on the side of the main feed
+    - Can view a list of users that follow their blog on a link on the side of the main feed.
+    - Takes user to /followers
 
 ## View Following 
 
 - **As any user**, I want to view a list of users that are following the blog I am looking at.
   - **Acceptance Criteria**:
     - Can click on followers on any user page and see the users who follow this blog.
+    - Takes user to /blogs/:blogname/following
 
 - **As a logged in user**, I want to view a list of users that are following my blog.
   - **Acceptance Criteria**:
     - Can click on link on the side of the main feed to see a list of users following their blog.
+    - Takes user to /following
 
 ## Follow and Unfollow Blogs
 
 - **As a logged in user**, I want to be able to follow blogs whose content I enjoy, or unfollow them if I change my mind. 
   - **Acceptance Criteria**:
-    - Can click at the top of any post where it shows the user name to follow that user
+    - Can go to a user's page and click to follow using button at the top of the page.
     - Can go to a user's page that they follow and click to unfollow using button at the top of the page.
 
 # Bonus
@@ -138,8 +156,8 @@
 
 - **As a logged in user**, I want to be able to add tags to posts that I reblog or create. I also want to be able to remove tags I don't want.
   - **Acceptance Criteria**:
-    - Can add tags to the bottom of a post as they are reblogging or creating it.
-    - Can delete tags from a post they created as they are reblogging or creating it, or by updating the post.
+    - Can add tags to the bottom of a post as they are reblogging or creating it in the modal popup.
+    - Can delete tags from a post they created as they are reblogging or creating it, or by updating the post in the modal popup.
 
 # Search
 
