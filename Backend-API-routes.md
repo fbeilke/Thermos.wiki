@@ -94,6 +94,7 @@ id3: { id3, blogName, email, profilePictureUrl },
 { id, blogName, email, profilePictureUrl, postsByUser, reblogsByUser }
 ```
 - Unsuccessful return: 
+```
 { 'error': 'User was not found' }
 status = 404
 ```
