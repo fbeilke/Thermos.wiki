@@ -39,3 +39,7 @@ Thermos is a cozy clone of social media site Tumblr, whose main feature is the a
 ## 7. Search 
 - Posts can be searched for by tags
 
+## 8. User settings
+- A logged in user can update password or blog name
+- A logged in user can permanently delete their blog
+
