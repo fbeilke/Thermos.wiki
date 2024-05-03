@@ -167,6 +167,23 @@
   - **Acceptance Criteria**:
     - Can put text into the search bar that matches with tags on any posts
 
+# Settings
+
+## Updating settings
+
+- **As a logged in user**, I want to be able to update my blog name and password.  
+  - **Acceptance Criteria**:
+    - Can click to update blog name or password from /settings page.
+    - Opens a modal to update the information listed.
+
+
+## Delete user account
+- **As a logged in user**, I want to be able to delete my account permanently.
+  - **Acceptance Criteria**:
+    - Can click button to delete blog from /settings page
+    - Opens a modal confirming delete and reminding user that this is a permanent action.
+
+
 
 
 
